@@ -1,0 +1,10 @@
+# flask
+# flask-cors
+# requests
+# python-dotenv
+# gunicorn
+fastapi
+uvicorn
+requests
+python-dotenv
+jinja2
